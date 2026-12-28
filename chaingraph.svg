@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="32" viewBox="0 0 138 32">
+  <g transform="translate(0,4) scale(.94)" color="#087970" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65">
+    <g fill="currentColor" stroke="none">
+      <path d="M12.55 11.05V2.15l7.7 4.45Z"/>
+      <path d="M13.1 12l7.7-4.45v8.9Z" opacity=".72"/>
+      <path d="M12.55 12.95l7.7 4.45-7.7 4.45Z" opacity=".5"/>
+      <path d="M11.45 12.95v8.9l-7.7-4.45Z" opacity=".64"/>
+      <path d="M10.9 12l-7.7 4.45v-8.9Z" opacity=".8"/>
+      <path d="M11.45 11.05 3.75 6.6l7.7-4.45Z" opacity=".92"/>
+    </g>
+  </g>
+  <text x="31" y="21" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#393539">chaingraph</text>
+</svg>
