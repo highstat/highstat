@@ -1,13 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="138" height="32" viewBox="0 0 138 32">
-  <g transform="translate(0,4) scale(.94)" color="#087970" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65">
-    <g fill="currentColor" stroke="none">
-      <path d="M12.55 11.05V2.15l7.7 4.45Z"/>
-      <path d="M13.1 12l7.7-4.45v8.9Z" opacity=".72"/>
-      <path d="M12.55 12.95l7.7 4.45-7.7 4.45Z" opacity=".5"/>
-      <path d="M11.45 12.95v8.9l-7.7-4.45Z" opacity=".64"/>
-      <path d="M10.9 12l-7.7 4.45v-8.9Z" opacity=".8"/>
-      <path d="M11.45 11.05 3.75 6.6l7.7-4.45Z" opacity=".92"/>
-    </g>
+  <g transform="translate(.9,4.45) scale(.90)" color="#805126" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65">
+    <circle cx="12" cy="12" r="7.65" fill="#cc9259" fill-opacity=".12" stroke-width="2.1"/>
+    <path d="M12 1.25v21.5M1.25 12h21.5M4.4 4.4l15.2 15.2M4.4 19.6 19.6 4.4" stroke-width="1.4"/>
+    <path d="M12 1.25v1.2m0 19.1v1.2M1.25 12h1.2m19.1 0h1.2M4.4 4.4l.85.85m13.5 13.5.85.85M4.4 19.6l.85-.85m13.5-13.5.85-.85" stroke-width="2.3"/>
+    <circle cx="12" cy="12" r="2.35" fill="#e4ae6a" stroke-width="1.35"/>
   </g>
   <text x="31" y="21" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#393539">chaingraph</text>
 </svg>

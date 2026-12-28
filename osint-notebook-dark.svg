@@ -1,15 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="180" height="32" viewBox="0 0 180 32">
-  <g transform="translate(0,4) scale(.94)" color="#d7ede1" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65">
-    <rect x="3.5" y="2" width="17" height="20" rx="2.5"/>
-    <path d="M7.5 2v20M1.5 6H5m-3.5 6H5m-3.5 6H5"/>
-    <g color="#9bf5c4" stroke="currentColor">
-      <path d="m16.6 7.4-5 4.6 5 4.6"/>
-      <g fill="currentColor" stroke="none">
-        <circle cx="16.6" cy="7.4" r="1.85"/>
-        <circle cx="11.6" cy="12" r="1.85"/>
-        <circle cx="16.6" cy="16.6" r="1.85"/>
-      </g>
+  <g transform="translate(.9,4.45) scale(.90)" color="#c2d2ed" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65">
+    <g transform="rotate(-31 12 12)">
+      <path d="M1 10.1h6.5v3.8H1m0-4.6v5.4"/>
+      <path d="M6.5 9.1H13v5.8H6.5Z" fill="#d89e56" fill-opacity=".7"/>
+      <path d="M12 8.1h8.5v7.8H12Z" fill="#8296b4" fill-opacity=".27"/>
+      <rect x="19.5" y="6.9" width="3.5" height="10.2" rx="1" fill="#e6b872" stroke-width="1.4"/>
     </g>
+    <path d="M10.7 20.8q2.6-2.3 5.2 0t5.2 0" stroke-width="1.45"/>
   </g>
   <text x="31" y="21" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#f6f0eb">osint-notebook</text>
 </svg>
